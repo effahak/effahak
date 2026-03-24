@@ -3,7 +3,7 @@
 🚀 About Me
 > 
 I'm a Computer Engineer passionate about backend systems, real-time apps, and automation.
-I build things that scale — from chat systems to complete web architectures.
+I build things that scale. From chat systems to complete web architectures.
 🧠 Tech Stack
 💻 Languages
 
