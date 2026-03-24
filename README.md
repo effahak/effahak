@@ -26,4 +26,4 @@ I build things that scale — from chat systems to complete web architectures.
 <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=effahak&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="effahak's GitHub activity graph" /> </p>
 📫 Connect With Me
 <p align="center"> <a href="https://www.linkedin.com/in/kofi-effah-asare-24b076331" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-Kofi%20Effah%20Asare-blue?style=flat-square&logo=linkedin"> </a> </p>
-<p align="center"> <i>“The compiler doesn’t scare me. The silence after does.”</i> </p>
+<p align="center"></p>
