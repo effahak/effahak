@@ -2,7 +2,7 @@
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Building+cool+things+with+code;Breaking+%7C+Fixing+%7C+Improving+Systems;Always+learning+something+new" alt="Typing SVG" /> </p>
 🚀 About Me
 > 
-I'm a Computer Engineer passionate about backend systems, real-time apps, and automation.
+I'm interested in backend systems, real-time apps, and automation.
 I build things that scale. From chat systems to complete web architectures.
 🧠 Tech Stack
 💻 Languages
